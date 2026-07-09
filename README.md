@@ -2,9 +2,13 @@
 
 > Get native Windows desktop notifications from Claude Code running in WSL2
 
-![notification preview](https://img.shields.io/badge/Windows-10%2F11-blue?logo=windows)
-![shell](https://img.shields.io/badge/WSL-2-green?logo=linux)
-![license](https://img.shields.io/badge/license-MIT-blue)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11-blue?logo=windows)](https://www.microsoft.com/windows)
+[![WSL](https://img.shields.io/badge/WSL-2-green?logo=linux)](https://learn.microsoft.com/en-us/windows/wsl/)
+[![License](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+
+🌐 **Language:** [English](./README.md) | [简体中文](./README_zh.md)
+
+---
 
 ## The Problem
 
@@ -78,7 +82,8 @@ claude-code-win-notify/
 ├── install.sh                  # One-click installer
 ├── uninstall.sh                # Remove hooks
 ├── windows-notification.ps1    # Notification script
-└── README.md
+├── README.md                   # English docs (this file)
+└── README_zh.md                # Chinese docs
 ```
 
 ## Notes
@@ -92,4 +97,4 @@ claude-code-win-notify/
 
 ## License
 
-MIT
+[MIT](./LICENSE)
