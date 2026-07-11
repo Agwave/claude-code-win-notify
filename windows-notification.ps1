@@ -11,6 +11,7 @@ param(
 function Send-ToastNotification {
     try {
         [Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime] > $null
+        [Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom, ContentType = WindowsRuntime] > $null
         $template = '<toast><visual><binding template="ToastText02"><text id="1">' + $Title + '</text><text id="2">' + $Message + '</text></binding></visual><audio src="ms-winsoundevent:Notification.Default"/></toast>'
         $xml = New-Object Windows.Data.Xml.Dom.XmlDocument
         $xml.LoadXml($template)
@@ -34,7 +35,7 @@ function Send-BalloonNotification {
         $notification.BalloonTipText = $Message
         $notification.Visible = $true
         $notification.ShowBalloonTip(5000)
-        Start-Sleep -Milliseconds 5000
+        Start-Sleep -Milliseconds 1500
         $notification.Dispose()
         return $true
     } catch {
